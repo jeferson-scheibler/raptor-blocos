@@ -29,7 +29,11 @@ Um botão de **PARAR** fica sempre visível e funciona mesmo se o programa trava
 
 ## De onde vem
 
-O Raptor Blocos nasce do projeto **Mini Baja**, elaborado pela **Engenharia Mecânica** da Univates, que fez as carcaças dos Mini Bajas. Os carros estão disponíveis nos **Laboratórios das Engenharias, no 4º andar do Prédio 11 da Univates**. O software e a eletrônica são construídos pelos cursos de **Engenharia de Software** e de **Engenharia da Computação**, com organização do DATI.
+O Raptor Blocos nasce do projeto **Mini Baja**, elaborado pela **Engenharia Mecânica** da Univates, que fez as carcaças dos Mini Bajas. Os carros estão disponíveis nos **Laboratórios das Engenharias, no 4º andar do Prédio 11 da Univates**. O software e a eletrônica são construídos pelos cursos de **Engenharia de Software** e de **Engenharia da Computação**, com organização do **DATI (Diretório Acadêmico de Tecnologia da Informação)**.
+
+## Quem organiza
+
+O **DATI** é a entidade que organiza o projeto e puxa à frente o grupo. Ele abre a construção para os colegas, reúne as pessoas dos cursos, divulga as tarefas, agenda reuniões e oficinas e é o canal oficial do projeto com a universidade, as escolas e a organização do evento.
 
 ## Como o projeto está organizado
 
@@ -57,7 +61,7 @@ Cada pasta tem seu próprio `README.md` explicando o que há nela e como começa
 
 ## Como participar
 
-O projeto é aberto aos colegas pelo DATI (Diretório Acadêmico de Tecnologia da Informação). Qualquer pessoa pode sugerir melhorias abrindo uma *issue*, e quem quiser mexer em algo pode pegar uma tarefa do roteiro. Não precisa saber tudo: há tarefas de código, de eletrônica, de texto, de teste e de desenho.
+O projeto é organizado pelo DATI e aberto a todos os colegas. Qualquer pessoa pode sugerir melhorias abrindo uma *issue*, e quem quiser mexer em algo pode pegar uma tarefa do roteiro. Não precisa saber tudo: há tarefas de código, de eletrônica, de texto, de teste e de desenho.
 
 Leia o [CONTRIBUTING.md](CONTRIBUTING.md) e o [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) antes da primeira contribuição.
 

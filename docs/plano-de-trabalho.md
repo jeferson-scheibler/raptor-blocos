@@ -7,7 +7,8 @@ Versão de 15/12/2026. Revise a cada marco.
 | Item | Valor |
 |---|---|
 | Evento | SAE Baja Sul, de 13 a 15 de novembro de 2027 |
-| Equipe hoje | 1 pessoa (Jeferson), com convite aos colegas do DATI depois do primeiro protótipo |
+| Organização | DATI (Diretório Acadêmico de Tecnologia da Informação) |
+| Equipe hoje | 1 pessoa (Jeferson), com convite aos colegas pelo DATI depois do primeiro protótipo |
 | Licença | MIT (código), CC BY-SA 4.0 (documentação e hardware) |
 | Prazo | cerca de 47 semanas a partir de 15/12/2026 |
 | Carro | mini baja com ESP32 TTGO T7 V1.3, controlado hoje pelo celular via Wi-Fi |
@@ -131,7 +132,9 @@ Com uma equipe pequena, uma pessoa pode ter vários papéis. O importante é cad
 - **Design e texto**: ícones, cores, textos curtos, revisão de português.
 - **Testadores**: usam, tentam quebrar, relatam.
 
-### Como o DATI entra
+### O DATI como organizador
+
+O **DATI** organiza o projeto e puxa à frente o grupo. A coordenação técnica inicial é do Jeferson, que cuida do roteiro, do firmware e do protocolo, e o DATI cuida da articulação com as pessoas e com a universidade:
 
 - Divulga o projeto e as tarefas para os cursos.
 - Empresta espaço e agenda para reuniões e oficinas.
