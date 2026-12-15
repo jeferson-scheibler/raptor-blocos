@@ -50,6 +50,7 @@ Cada pasta tem um `README.md` com o que há nela.
 |---|---|
 | Entender a ideia e o plano | [docs/visao.md](docs/visao.md) e [docs/plano-de-trabalho.md](docs/plano-de-trabalho.md) |
 | Ver como as peças se ligam | [docs/arquitetura.md](docs/arquitetura.md) |
+| Conhecer as tecnologias e o que falta decidir | [docs/tecnologias.md](docs/tecnologias.md) |
 | Ajudar com código, hardware ou texto | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Escolher uma tarefa | [docs/roteiro/README.md](docs/roteiro/README.md) |
 | Montar o carro | [hardware/README.md](hardware/README.md) |
