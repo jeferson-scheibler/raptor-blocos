@@ -50,7 +50,7 @@ O botão PARAR precisa funcionar mesmo se o interpretador estiver ocupado. Ele f
 - Navegação por teclado em todas as telas.
 - Não depender só de som nem só de cor.
 - Tamanho da letra ajustável.
-- Testar o app com uma pessoa daltônica (laranja e grafite precisam se distinguir por brilho, não por matiz).
+- Testar o app com uma pessoa daltônica (amarelo e grafite precisam se distinguir por brilho, não por matiz).
 
 ## 6. Privacidade e uso em escola
 
