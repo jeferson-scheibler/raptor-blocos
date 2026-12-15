@@ -79,6 +79,7 @@ O ramal de 5 V do LM2596 hoje tem porta-fusível de 2 A e alimenta a ESP, o sens
 - **GND primeiro:** ligue o GND antes do sinal e do 5 V, e desligue o carro antes de soldar.
 - **Uma linha de dados por função** (setas, faróis) deixa os efeitos independentes e evita atrasos. A ESP32 tem vários canais RMT.
 - **Evite o GPIO 5 para os novos módulos:** é um pino de boot e atrapalha a gravação (tarefa T-049). Escolher pinos livres, como o 16 ou o 19, depois de conferir a [pinagem](pinagem.md).
+- Cada módulo liga por conector de 3 vias, descrito em [conectores.md](conectores.md).
 - Proteger a entrada com fusível, e isolar bem as soldas, porque o carro vibra.
 
 ## Para a próxima etapa
