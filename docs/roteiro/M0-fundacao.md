@@ -2,10 +2,10 @@
 
 | Código | Tarefa | Área | Tam. | Perfil | 1ª |
 |---|---|---|---|---|---|
-| T-001 | Nome Raptor Blocos aprovado em 15/12/2026. Falta pesquisar se já existe outro projeto com o mesmo nome | docs | P | Todos | |
+| T-001 | Pesquisar se já existe outro projeto com o nome Raptor Blocos (aprovado em 15/12/2026) | docs | P | Todos | |
 | T-002 | Publicar o repositório no GitHub (conta ou organização do DATI) e ligar as issues, discussões e rótulos | docs | P | Todos | |
 | T-003 | Revisar `docs/` com 3 pessoas de fora (o texto está claro?) | docs | M | Todos | sim |
-| T-004 | Logo e regras de uso criados em `docs/identidade/`. Falta revisar com o DATI | docs | M | Todos | sim |
+| T-004 | Revisar com o DATI o logo e as regras de uso (em `docs/identidade/`) | docs | M | Todos | sim |
 | T-005 | Preparar a apresentação do projeto para o DATI e o convite aos colegas | docs | M | Todos | |
 | T-006 | Confirmar com a organização do evento: espaço, tomada, Wi-Fi, programação | docs | P | Todos | |
 | T-007 | Escrever os esquemas JSON do protocolo (`software/protocolo/esquemas/`) | protocolo | M | EC, ES | |

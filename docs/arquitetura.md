@@ -1,6 +1,6 @@
 # Arquitetura
 
-Este documento explica como as partes do Raptor Blocos se encaixam e por que escolhemos cada uma. As decisões formais, com prós e contras, ficam em [decisoes/](decisoes/).
+Como as partes do Raptor Blocos se ligam. As decisões formais, com prós e contras, estão em [decisoes/](decisoes/).
 
 ## Visão geral
 
@@ -36,54 +36,50 @@ Este documento explica como as partes do Raptor Blocos se encaixam e por que esc
                     +---------------------------+
 ```
 
-A ideia central: o **app decide o que fazer**, o **carro decide o que é seguro fazer**. O programa dos blocos roda no computador, que manda ao carro o estado desejado (por exemplo: tração 40%, seta esquerda ligada). O carro aplica esse estado só enquanto estiver recebendo sinal e enquanto o sensor não disser que há obstáculo.
+O app decide o que fazer e o carro decide o que é seguro fazer. O programa roda no computador e manda ao carro o estado desejado, por exemplo tração em 40% e seta esquerda ligada. O carro só aplica esse estado enquanto recebe sinal e o sensor não acusa obstáculo.
 
 ## Decisões em resumo
 
-| Tema | Recomendação | Registro |
+| Tema | Escolha | Registro |
 |---|---|---|
-| Tecnologia do app | Tauri 2 com TypeScript e Blockly, o mesmo código roda também no navegador | [0002](decisoes/0002-tecnologia-do-app.md) |
-| Onde o programa roda | No computador (interpretador no app). Envio para o carro fica para depois | [0003](decisoes/0003-onde-o-programa-roda.md) |
-| Ligação com o carro | Wi-Fi do próprio carro, WebSocket. USB e Bluetooth depois | [0004](decisoes/0004-ligacao-com-o-carro.md) |
+| Tecnologia do app | Tauri 2 com TypeScript e Blockly. O mesmo código roda no navegador | [0002](decisoes/0002-tecnologia-do-app.md) |
+| Onde o programa roda | No computador, com o interpretador no app. O envio para o carro fica para depois | [0003](decisoes/0003-onde-o-programa-roda.md) |
+| Ligação com o carro | Wi-Fi do próprio carro, por WebSocket. USB e Bluetooth depois | [0004](decisoes/0004-ligacao-com-o-carro.md) |
 | Protocolo | JSON por mensagens, comandos de estado, versionado | [0005](decisoes/0005-protocolo.md) |
-| Simulador | No app, usando o mesmo protocolo | [0006](decisoes/0006-simulador.md) |
-| Repositório | Monorepo com `software/`, `firmware/`, `hardware/`, `docs/` | [0001](decisoes/0001-repositorio-unico.md) |
+| Simulador | Dentro do app, com o mesmo protocolo | [0006](decisoes/0006-simulador.md) |
+| Repositório | Monorepo com `software/`, `firmware/`, `hardware/` e `docs/` | [0001](decisoes/0001-repositorio-unico.md) |
 
-## 1. Tecnologia do app desktop
+## 1. Tecnologia do app
 
-Critérios: ser simples de aprender para estudantes de software, ter instalador leve, rodar em Windows e Linux (e macOS), ter um bom editor de blocos pronto e poder mostrar o mesmo app em um navegador.
+Critérios: simples de aprender para estudantes de software, instalador leve, Windows e Linux (e macOS), editor de blocos pronto e possibilidade de rodar no navegador.
 
 | Opção | Prós | Contras |
 |---|---|---|
-| **Tauri 2 + TypeScript + Blockly** | Instalador pequeno (poucos MB), consumo baixo de memória, usa o motor de navegador do sistema, lógica toda em TypeScript, parte nativa fina | Precisa de Rust só para compilar o casco; o motor web muda entre sistemas (WebView2 no Windows, WebKitGTK no Linux), com pequenas diferenças |
-| Electron + TypeScript + Blockly | Mais conhecido, um único motor (Chromium) em todo sistema, muita documentação | Instalador grande (mais de 100 MB), mais memória, atualizações de segurança constantes |
-| Só página web (PWA) | Nada para instalar, roda até em Chromebook | Conexão com o carro fica presa às regras do navegador (página segura falando com Wi-Fi sem HTTPS), sem USB estável em todo navegador, sem controle da janela |
-| Python com Qt | Linguagem comum entre estudantes | Editor de blocos pronto é fraco, distribuição de instalador é mais difícil, interface menos bonita |
+| **Tauri 2 + TypeScript + Blockly** | Instalador de poucos MB, pouca memória, usa o motor web do sistema, lógica toda em TypeScript | Precisa de Rust para compilar o casco. O motor web varia (WebView2 no Windows, WebKitGTK no Linux), com pequenas diferenças |
+| Electron + TypeScript + Blockly | Mais conhecido, um único motor (Chromium), muita documentação | Instalador acima de 100 MB, mais memória, atualizações de segurança frequentes |
+| Só página web (PWA) | Nada para instalar | A conexão com o carro fica sujeita às regras do navegador (página segura falando com Wi-Fi sem HTTPS) e não há USB estável em todos |
+| Python com Qt | Linguagem comum entre estudantes | Editor de blocos pronto é fraco, instalador mais difícil, interface menos cuidada |
 | Flutter desktop | Um código para celular e computador | Sem editor de blocos pronto, ecossistema menor para este uso |
 
-**Recomendação: Tauri 2 com TypeScript, Vite e Blockly.**
+Escolha: Tauri 2 com TypeScript, Vite e Blockly.
 
-Motivos:
+- O Blockly é a biblioteca de blocos mais madura e base de várias ferramentas de ensino. É feita para web, então serve ao Tauri e ao Electron.
+- Blocos, núcleo, protocolo e simulador ficam em pacotes TypeScript que não dependem do casco. Se o Tauri der problema, trocá-lo por Electron leva dias.
+- O instalador pequeno ajuda em escolas com internet lenta.
+- O mesmo código roda no navegador, para desenvolvimento e demonstrações rápidas no simulador.
+- O Rust fica restrito a um arquivo pequeno (janela, rede e, depois, porta USB). Quem mexe só nos blocos não precisa saber Rust.
 
-- O Blockly é a biblioteca de blocos mais madura e é a base de ferramentas conhecidas de ensino. Ela é de web, então combina com Tauri e Electron.
-- Toda a lógica (blocos, núcleo, protocolo, simulador) fica em pacotes TypeScript **sem dependência do casco**. Se um dia o Tauri causar problema, trocar o casco por Electron é questão de dias, não de refazer o projeto. Isso reduz o risco da escolha.
-- Um instalador pequeno ajuda em oficinas onde a internet da escola é lenta.
-- O mesmo código roda no navegador para desenvolvimento e para demonstrações rápidas (modo simulador).
-- Rust fica restrito a um arquivo pequeno do casco (janela, acesso à rede e, depois, à porta USB). Quem só mexe nos blocos não precisa saber Rust.
-
-**Ponto de atenção:** o WebKitGTK do Linux tem diferenças de renderização. Para isso, a integração contínua deve gerar e testar o app nos três sistemas desde o marco M1, e as telas devem ser simples (sem efeitos pesados).
+O WebKitGTK do Linux renderiza de forma um pouco diferente. A integração contínua deve compilar e testar o app nos três sistemas desde o M1, e as telas devem evitar efeitos pesados.
 
 ## 2. Como os blocos viram comandos
 
-Fluxo completo:
+1. O estudante monta os blocos no Blockly.
+2. O Blockly gera uma árvore de instruções em JSON, no nosso formato (não gera JavaScript solto). Assim dá para validar, salvar, mostrar e rodar o programa no simulador ou no carro sem executar código arbitrário.
+3. O núcleo, um interpretador pequeno com relógio próprio, executa as instruções passo a passo. Cada bloco muda o estado desejado do carro (tração, direção, luzes, buzzer) ou espera algo (tempo, sensor).
+4. A cada 100 ms, o núcleo manda ao carro o estado completo. Isso também serve de sinal de vida.
+5. O carro aplica o estado dentro de limites seguros e responde com o estado real e os sensores.
 
-1. **Blocos**: o estudante monta no Blockly.
-2. **Programa**: o Blockly gera uma árvore de instruções em JSON no **nosso formato** (não gera JavaScript solto). Isso permite validar, salvar, mostrar e rodar no simulador ou no carro do mesmo jeito, sem executar código arbitrário.
-3. **Núcleo**: um interpretador pequeno executa as instruções passo a passo, com relógio próprio. Cada bloco muda o **estado desejado** do carro (tração, direção, luzes, buzzer) ou espera algo (tempo, sensor).
-4. **Transporte**: a cada 100 ms (10 vezes por segundo), o núcleo manda ao carro o estado desejado completo. Isso também serve como sinal de vida.
-5. **Carro**: aplica o estado dentro de limites seguros e responde com o estado real e os sensores.
-
-Exemplo de programa:
+Exemplo:
 
 ```
 quando começar
@@ -93,81 +89,79 @@ quando começar
   parar
 ```
 
-vira, no núcleo, uma sequência como: `seta_e=on`, `tracao=40` durante 2000 ms, `seta_e=off`, `tracao=0`.
+No núcleo isso vira `seta_e=on`, `tracao=40` por 2000 ms, `seta_e=off`, `tracao=0`.
 
-### Por que o programa roda no computador (e não no carro)
+### Por que o programa roda no computador
 
-| | No computador (recomendado) | No carro (futuro) |
+| | No computador (escolhido) | No carro (futuro) |
 |---|---|---|
-| Prós | Fácil de depurar, mostra o bloco em execução, firmware simples, atualizar é só trocar o app | Funciona sem computador, sem depender do Wi-Fi |
-| Contras | Depende do Wi-Fi durante a execução | Precisa de interpretador no ESP32, mais difícil de testar e atualizar |
+| Prós | Fácil de depurar, mostra o bloco em execução, firmware simples, atualizar é trocar o app | Funciona sem computador e sem Wi-Fi |
+| Contras | Depende do Wi-Fi durante a execução | Exige interpretador no ESP32, mais difícil de testar e atualizar |
 
-O carro **para sozinho** se o sinal sumir, então depender do Wi-Fi não é um risco de segurança, só de continuidade. O envio do programa para o carro (modo autônomo) está previsto depois do MVP e usará a mesma árvore de instruções.
+Como o carro para sozinho quando o sinal some, depender do Wi-Fi afeta a continuidade, não a segurança. O modo autônomo está previsto depois do MVP e usará a mesma árvore de instruções.
 
 ## 3. Ligação com o carro
 
 | Meio | Prós | Contras | Papel |
 |---|---|---|---|
-| **Wi-Fi do carro (ESP32 como ponto de acesso)** | Já funciona hoje, sem cadastro nem pareamento, igual em todos os sistemas, boa velocidade | O computador perde a internet enquanto conectado; em eventos há muitas redes e interferência | **Principal** |
-| Wi-Fi via roteador do local | Computador mantém a internet, alcance maior | Depende de uma rede que a gente não controla | Opcional depois |
-| USB serial (cabo) | Mais confiável, serve também para gravar o firmware, ótimo plano B no evento | Cabo limita o movimento | **Plano B** e atualização de firmware |
-| Bluetooth (BLE) | Sem perda de internet | Suporte irregular nos sistemas de computador, pareamento confunde iniciantes, dá menos banda | Fora do MVP |
+| **Wi-Fi do carro (ESP32 como ponto de acesso)** | Já funciona, sem cadastro nem pareamento, igual em todos os sistemas, boa velocidade | O computador perde a internet enquanto conectado. Em eventos há muitas redes e interferência | Principal |
+| Wi-Fi via roteador do local | O computador mantém a internet e o alcance é maior | Depende de uma rede fora do nosso controle | Opcional, depois |
+| USB serial | Mais confiável, serve também para gravar o firmware | O cabo limita o movimento | Plano B e atualização de firmware |
+| Bluetooth (BLE) | Não tira o computador da internet | Suporte irregular, pareamento confunde iniciantes, menos banda | Fora do MVP |
 
-Plano para a conexão:
+A conexão funciona assim:
 
-- O carro cria a rede `RaptorBaja-XXXX` (parte final única de cada carro) com senha impressa na etiqueta.
-- O app tem um assistente de 3 passos: "Ligue o carro", "Conecte o computador à rede do carro", "Pronto". O app detecta o carro sozinho em `192.168.4.1`.
-- Só um app controla o carro por vez. Um segundo recebe a mensagem "carro ocupado".
+- O carro cria a rede `RaptorBaja-XXXX` (o final é único por carro), com a senha impressa numa etiqueta.
+- O app tem um assistente de 3 passos: ligar o carro, conectar o computador à rede dele e pronto. O app encontra o carro em `192.168.4.1`.
+- Só um app controla o carro por vez. O segundo recebe "carro ocupado".
 
-## 4. Protocolo de comunicação
+## 4. Protocolo
 
-Resumo das regras (a especificação completa está em [software/protocolo/PROTOCOLO.md](../software/protocolo/PROTOCOLO.md)):
+A especificação completa está em [software/protocolo/PROTOCOLO.md](../software/protocolo/PROTOCOLO.md). As regras principais:
 
-- Mensagens em JSON de texto, por **WebSocket** (porta 81 no carro, rota `/ws`). Legível a olho nu, fácil de depurar, fácil de implementar em qualquer linguagem.
-- **Comandos de estado**, não de evento: o app diz "como o carro deve estar", não "faça isto uma vez". Se uma mensagem se perder, a seguinte corrige.
-- **Sinal de vida**: o app manda o estado a cada 100 ms. Sem mensagem por 500 ms, o carro para.
-- **Parar** é uma mensagem curta, aceita sempre, de qualquer origem.
-- **Versão** no primeiro aperto de mão. O carro diz o que ele tem (por exemplo: com ou sem direção, com ou sem sensor), e o app esconde os blocos que não servem.
-- **Campos desconhecidos são ignorados**, para o app e o firmware evoluírem em ritmos diferentes.
-- Mantemos as rotas HTTP atuais (`/comando`, `/pisca`, `/parar`) por compatibilidade com a tela do celular.
+- Mensagens em JSON de texto por WebSocket (porta 81 no carro, rota `/ws`). É legível e fácil de depurar em qualquer linguagem.
+- Os comandos descrevem o estado do carro, não eventos. Se uma mensagem se perder, a próxima corrige.
+- O app manda o estado a cada 100 ms. Sem mensagem por 500 ms, o carro para.
+- A mensagem `parar` é curta e aceita sempre.
+- No primeiro contato o carro informa o que tem (com ou sem direção, com ou sem sensor) e o app esconde os blocos que não servem.
+- Campos desconhecidos são ignorados, para app e firmware evoluírem em ritmos diferentes.
+- As rotas HTTP atuais (`/comando`, `/pisca`, `/parar`) continuam, para a tela do celular.
 
-Por que não uma opção binária: JSON a 10 mensagens por segundo é leve para um ESP32 e muito mais fácil para estudantes inspecionarem e testarem. Se um dia for preciso, um formato binário entra como nova versão.
+JSON a 10 mensagens por segundo é leve para o ESP32 e mais fácil de inspecionar. Se algum dia for preciso, um formato binário entra como nova versão.
 
-## 5. Simulador e modo de teste sem o carro
+## 5. Simulador
 
-O simulador é uma parte do app, não um programa à parte, e **fala o mesmo protocolo** que o carro. Assim o mesmo programa de blocos roda nos dois, e os testes automáticos conferem o comportamento sem hardware.
+O simulador faz parte do app e fala o mesmo protocolo que o carro. Assim o mesmo programa roda nos dois e os testes automáticos conferem o comportamento sem hardware. Ele tem três usos:
 
-Três formas de uso:
+1. **No app:** o botão "Simulador" fica ao lado do "Carro" e mostra uma pista vista de cima, o carro, as luzes, o sensor de distância (um raio) e a bateria.
+2. **Carro falso por linha de comando:** um servidor WebSocket em Node que se comporta como o carro, para testar a conexão e rodar a integração contínua.
+3. **Gravação e repetição:** salva o que o programa mandou e reproduz depois, útil para achar problemas.
 
-1. **Dentro do app**: botão "Simulador" ao lado do "Carro". Mostra uma pista vista de cima, o carro, as luzes, o sensor de distância (um raio), e o estado da bateria.
-2. **Carro falso por linha de comando**: um servidor WebSocket em Node que se comporta como o carro. Serve para testar a conexão e rodar testes na integração contínua.
-3. **Gravação e repetição**: salvar o que o programa mandou e reproduzir depois (usado também para achar problemas).
+A primeira versão usa um modelo simples (posição, ângulo, velocidade), com paredes e caixas como obstáculos e sensor por raio. Física mais realista fica para depois.
 
-Primeira versão do simulador: modelo cinemático simples (posição, ângulo, velocidade), paredes e caixas como obstáculos, sensor de distância por raio. Física mais realista fica para depois.
+## 6. Ensino médio
 
-## 6. Requisitos para o ensino médio
+Detalhes em [requisitos-ensino-medio.md](requisitos-ensino-medio.md).
 
-Resumo (detalhes em [requisitos-ensino-medio.md](requisitos-ensino-medio.md)):
+- **Pouca leitura:** ícones grandes com uma ou duas palavras e erros de uma linha com desenho.
+- **Interface clara:** poucos blocos por vez, categorias por cor e um modo iniciante só com o essencial.
+- **Seguro por padrão:** velocidade limitada em modo oficina, carro só anda depois de um "ligar" explícito, parada sempre à vista.
+- **Parada:** botão PARAR, tecla `Espaço`, falta de sinal por meio segundo, sensor de obstáculo e o interruptor da bateria.
 
-- **Pouca leitura**: ícones grandes com uma ou duas palavras, mensagens de erro de uma linha com um desenho.
-- **Interface clara**: poucos blocos por vez, categorias por cor, um modo "iniciante" que mostra só o essencial.
-- **Seguro por padrão**: velocidade limitada em modo oficina, carro só anda depois de um "ligar" explícito, parada sempre à vista.
-- **Como parar tudo**: botão PARAR sempre visível, tecla `Espaço`, falta de sinal por meio segundo, sensor de obstáculo, e o interruptor físico da bateria.
+## 7. O que já existe
 
-## 7. Dados do carro e reaproveitamento do que existe
-
-O firmware atual (`firmware/mini_baja_v0/`) já controla todos os módulos pelo celular, com o servidor HTTP no próprio ESP32 e a regra de parada por falta de sinal. A migração é feita em passos:
+O firmware atual (`firmware/mini_baja_v0/`) controla todos os módulos pelo celular, com servidor HTTP no ESP32 e parada por falta de sinal. A migração segue estes passos:
 
 1. Manter o firmware atual funcionando.
-2. Acrescentar o servidor WebSocket que fala o protocolo novo, reaproveitando as funções de tração, luzes, buzzer e sensor.
-3. Separar o código em arquivos (hoje é um só de mais de mil linhas) em `firmware/raptor_fw/`.
-4. Remover o que for obsoleto só depois que o app novo estiver estável.
+2. Acrescentar o servidor WebSocket com o protocolo novo, reaproveitando as funções de tração, luzes, buzzer e sensor.
+3. Dividir o código em arquivos (hoje é um só, com mais de mil linhas) em `firmware/raptor_fw/`.
+4. Remover o que ficar obsoleto só depois que o app novo estiver estável.
 
-A tela do celular continua como alternativa de controle manual, e serve de teste durante o desenvolvimento.
+A tela do celular continua como controle manual e serve de teste durante o desenvolvimento.
 
 ## 8. Qualidade e segurança
 
-- **Testes**: núcleo, protocolo e simulador com testes automáticos (Vitest). Testes de compatibilidade do protocolo com exemplos fixos em `software/protocolo/exemplos/`.
-- **Integração contínua**: a cada pull request, rodar testes e compilar o app nos três sistemas.
-- **Segurança**: camadas independentes (app, carro, físico). Nenhuma depende de outra para parar o carro.
-- **Privacidade**: o app não coleta dados nem usa a internet para funcionar. Nada de contas.
+- **Testes:** núcleo, protocolo e simulador com Vitest. O protocolo tem testes de compatibilidade com exemplos fixos em `software/protocolo/exemplos/`.
+- **Integração contínua:** a cada pull request, roda os testes e compila o app nos três sistemas.
+- **Segurança:** camadas independentes (app, carro, físico). Cada uma para o carro sem depender das outras.
+- **Privacidade:** o app não coleta dados, não usa a internet para funcionar e não tem contas.

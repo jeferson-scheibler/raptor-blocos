@@ -14,7 +14,7 @@ Como o app e o carro conversam. Escrito para ser lido por quem está começando.
 
 1. Toda mensagem tem o campo `t` (tipo).
 2. Campos que você não conhece devem ser **ignorados**. Isso deixa app e firmware evoluírem em ritmos diferentes.
-3. Números em porcentagem vão de -100 a 100 (inteiros). Distâncias em milímetros. Tensão em milivolts. Tempo em milissegundos.
+3. Porcentagens são inteiros de -100 a 100. Distância em milímetros, tensão em milivolts e tempo em milissegundos.
 4. O carro aceita **um controle por vez**. Um segundo recebe `erro` com código `OCUPADO` e é desconectado.
 5. Nomes dos campos em português, sem acento, minúsculos, com sublinhado.
 

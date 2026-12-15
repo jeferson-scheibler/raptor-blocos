@@ -1,6 +1,6 @@
 # Requisitos para o ensino médio
 
-O app será usado por estudantes de 14 a 18 anos, muitas vezes na primeira vez que programam algo. Estas regras valem para toda tela e todo texto.
+O app será usado por estudantes de 14 a 18 anos, em geral na primeira vez que programam. Estas regras valem para toda tela e todo texto.
 
 ## 1. Pouca leitura
 
@@ -26,13 +26,13 @@ O app será usado por estudantes de 14 a 18 anos, muitas vezes na primeira vez q
 - O carro **não anda** ao conectar. Primeiro o estudante aperta **Ligar**.
 - **Modo oficina** é o padrão: tração limitada (valor do protocolo, hoje 40%), velocidade da direção reduzida.
 - Antes do primeiro Play de uma sessão, o app mostra uma checagem de 3 itens com desenhos: "Rodas livres? Pista livre? Alguém perto do botão da bateria?".
-- O programa não executa nada perigoso por acaso: um bloco "andar" sem tempo ou "repetir para sempre" mostra um aviso e o limite de tempo é padrão (60 s) para o programa inteiro, que pode ser mudado só no modo completo.
+- Um bloco "andar" sem tempo ou um "repetir para sempre" mostra um aviso. O programa inteiro tem limite de 60 s, que só pode ser mudado no modo completo.
 - Todo programa começa com **o carro parado** e termina com **o carro parado**.
 - O sensor frontal sempre vale mais do que o programa.
 
 ## 4. Como parar tudo
 
-Quatro caminhos independentes, cada um funciona sem os outros:
+Há cinco caminhos para parar o carro, e cada um funciona sem os outros:
 
 | Caminho | O que faz | Quem decide |
 |---|---|---|

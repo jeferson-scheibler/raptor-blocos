@@ -6,7 +6,7 @@ body:
     id: marco
     attributes:
       label: Marco
-      placeholder: "M1 Protótipo ponta a ponta"
+      placeholder: "M1 Primeiro ciclo"
     validations: { required: true }
   - type: dropdown
     id: area

@@ -1,6 +1,6 @@
 # Roteiro de tarefas
 
-Cada arquivo é um marco do [plano de trabalho](../plano-de-trabalho.md). Cada tarefa tem um código (`T-001`), uma área, um tamanho e critérios de pronto. Quando o repositório estiver no GitHub, cada tarefa vira uma issue com o mesmo código no título.
+Cada arquivo é um marco do [plano de trabalho](../plano-de-trabalho.md). Cada tarefa tem um código (`T-001`), uma área, um tamanho e critérios de pronto, e existe como issue no GitHub com o mesmo código no título.
 
 ## Como ler
 

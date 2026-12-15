@@ -2,78 +2,68 @@
 
 # Raptor Blocos
 
-Programe um mini baja de verdade arrastando blocos.
+Programa de computador, aberto e gratuito, para controlar um mini baja montando blocos, no estilo do LEGO Mindstorms EV3. Você monta o programa, aperta Play e o carro anda, pisca e buzina. Sem o carro por perto, um simulador na tela faz o mesmo.
 
-O Raptor Blocos é um programa para computador, aberto e gratuito, no estilo dos kits educacionais de robótica (como o LEGO Mindstorms EV3). Você monta um programa com blocos coloridos, aperta Play e o mini baja anda, pisca, buzina e desvia de obstáculos. Se não tiver o carro por perto, um simulador na própria tela faz o mesmo papel.
-
-> Status: **planejamento e estrutura**. O app ainda não existe. Esta etapa define o plano, a arquitetura e a organização para que mais gente possa construir junto. Veja o andamento em [docs/plano-de-trabalho.md](docs/plano-de-trabalho.md).
+> Status: planejamento. O app ainda não existe. O plano e a estrutura estão em [docs/plano-de-trabalho.md](docs/plano-de-trabalho.md).
 
 ## Para quem é
 
-- **Estudantes do ensino médio**, em oficinas e feiras: poucos textos, ícones grandes, resultado imediato.
-- **Equipes de Baja e estudantes de engenharia**: ver como software, eletrônica e mecânica se encontram em um veículo, e mexer no código por baixo dos blocos.
-- **Colegas de Engenharia de Software e Engenharia da Computação** que querem uma vitrine real para portfólio e projeto de extensão.
+- Estudantes do ensino médio, em oficinas e feiras.
+- Equipes de Baja e estudantes de engenharia que querem ver como software, eletrônica e mecânica funcionam juntos num veículo.
+- Colegas de Engenharia de Software e de Engenharia da Computação que querem um projeto real para portfólio e extensão.
 
-A primeira apresentação pública está prevista para o **SAE Baja Sul, de 13 a 15 de novembro de 2027**.
+A primeira apresentação pública será no SAE Baja Sul, de 13 a 15 de novembro de 2027.
 
-## O que o mini baja faz
+## O que os blocos controlam
 
-| Módulo | O que os blocos controlam |
+| Módulo | Blocos |
 |---|---|
 | Tração | Andar para frente e para trás, velocidade, parar |
-| Direção | Virar para a esquerda e para a direita, centralizar |
-| Sinaleiros | Setas, pisca-alerta e luz de ré |
-| Farol | Ligar e desligar, trocar o modo |
+| Direção | Virar para os lados, centralizar |
+| Sinaleiros | Setas, pisca-alerta, luz de ré |
+| Farol | Ligar, desligar, trocar o modo |
 | Buzzer | Buzina e bipes |
-| Sensores | Distância à frente (obstáculo), bateria |
+| Sensores | Distância à frente, bateria |
 
-Um botão de **PARAR** fica sempre visível e funciona mesmo se o programa travar. Veja os requisitos de segurança em [docs/requisitos-ensino-medio.md](docs/requisitos-ensino-medio.md).
+O botão PARAR fica sempre visível e funciona mesmo se o programa travar. Os requisitos de segurança estão em [docs/requisitos-ensino-medio.md](docs/requisitos-ensino-medio.md).
 
-## De onde vem
+## Origem e organização
 
-O Raptor Blocos nasce do projeto **Mini Baja**, elaborado pela **Engenharia Mecânica** da Univates, que fez as carcaças dos Mini Bajas. Os carros estão disponíveis nos **Laboratórios das Engenharias, no 4º andar do Prédio 11 da Univates**. O software e a eletrônica são construídos pelos cursos de **Engenharia de Software** e de **Engenharia da Computação**, com organização do **DATI (Diretório Acadêmico de Tecnologia da Informação)**.
+O projeto parte do Mini Baja da Engenharia Mecânica da Univates, que fez as carcaças dos carros. Eles ficam nos Laboratórios das Engenharias, no 4º andar do Prédio 11. O software e a eletrônica ficam com os cursos de Engenharia de Software e de Engenharia da Computação.
 
-## Quem organiza
+Quem organiza o projeto e puxa o grupo é o DATI (Diretório Acadêmico de Tecnologia da Informação). Ele reúne as pessoas dos cursos, divulga as tarefas, agenda reuniões e oficinas e representa o projeto perante a universidade, as escolas e a organização do evento.
 
-O **DATI** é a entidade que organiza o projeto e puxa à frente o grupo. Ele abre a construção para os colegas, reúne as pessoas dos cursos, divulga as tarefas, agenda reuniões e oficinas e é o canal oficial do projeto com a universidade, as escolas e a organização do evento.
-
-## Como o projeto está organizado
+## Pastas
 
 ```
-raptor-blocos/
-  software/    app de blocos, interpretador, simulador e protocolo
-  firmware/    código da placa ESP32 que fica no carro
-  hardware/    esquemas, lista de materiais, placa, gabaritos e peças 3D
-  docs/        plano, arquitetura, decisões, guias e roteiro de tarefas
+software/    app de blocos, interpretador, simulador e protocolo
+firmware/    código da placa ESP32 que fica no carro
+hardware/    esquemas, lista de materiais, placa, gabaritos e peças 3D
+docs/        plano, arquitetura, decisões, guias e roteiro de tarefas
 ```
 
-Cada pasta tem seu próprio `README.md` explicando o que há nela e como começar.
+Cada pasta tem um `README.md` com o que há nela.
 
 ## Por onde começar
 
 | Eu quero... | Leia |
 |---|---|
 | Entender a ideia e o plano | [docs/visao.md](docs/visao.md) e [docs/plano-de-trabalho.md](docs/plano-de-trabalho.md) |
-| Entender como as peças conversam | [docs/arquitetura.md](docs/arquitetura.md) |
-| Ajudar com código, hardware ou textos | [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Ver como as peças se ligam | [docs/arquitetura.md](docs/arquitetura.md) |
+| Ajudar com código, hardware ou texto | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Escolher uma tarefa | [docs/roteiro/README.md](docs/roteiro/README.md) |
 | Montar o carro | [hardware/README.md](hardware/README.md) |
 | Dar uma oficina | [docs/guias/oficina-ensino-medio.md](docs/guias/oficina-ensino-medio.md) |
-| Saber o significado das palavras | [docs/glossario.md](docs/glossario.md) |
+| Consultar um termo | [docs/glossario.md](docs/glossario.md) |
 
 ## Como participar
 
-O projeto é organizado pelo DATI e aberto a todos os colegas. Qualquer pessoa pode sugerir melhorias abrindo uma *issue*, e quem quiser mexer em algo pode pegar uma tarefa do roteiro. Não precisa saber tudo: há tarefas de código, de eletrônica, de texto, de teste e de desenho.
-
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) e o [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) antes da primeira contribuição.
+O projeto é aberto a todos os colegas. Para sugerir algo, abra uma issue. Para ajudar, pegue uma tarefa do roteiro: há tarefas de código, eletrônica, texto, teste e desenho, e não é preciso saber tudo. Antes da primeira contribuição, leia o [CONTRIBUTING.md](CONTRIBUTING.md) e o [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## Licenças
 
-- Código (`software/`, `firmware/`): **MIT**.
-- Documentação e hardware (`docs/`, `hardware/`): **CC BY-SA 4.0**.
-
-Detalhes em [LICENCAS.md](LICENCAS.md).
+Código (`software/`, `firmware/`): MIT. Documentação e hardware (`docs/`, `hardware/`): CC BY-SA 4.0. Detalhes em [LICENCAS.md](LICENCAS.md).
 
 ## Segurança
 
-O carro tem motor, bateria de chumbo de 12 V e partes que giram. Leia o [SECURITY.md](SECURITY.md) e siga sempre as regras de segurança dos guias antes de ligar.
+O carro tem motor, bateria de chumbo de 12 V e partes que giram. Leia o [SECURITY.md](SECURITY.md) e siga as regras dos guias antes de ligar.

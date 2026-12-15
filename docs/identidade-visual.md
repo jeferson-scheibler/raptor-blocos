@@ -4,7 +4,7 @@ Estas regras valem para o app, o site, os guias e o material de oficina.
 
 ## Ideia
 
-Visual de equipamento de engenharia: sóbrio, firme, legível. Laranja forte, grafite e branco. Nada de enfeite.
+Visual de equipamento de engenharia, sóbrio e legível, em laranja, grafite e branco, sem enfeites.
 
 ## Cores
 
