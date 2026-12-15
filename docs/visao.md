@@ -4,6 +4,10 @@
 
 Um programa de blocos, aberto e feito por estudantes, para qualquer pessoa programar um mini baja de verdade em poucos minutos.
 
+## Origem
+
+O projeto nasce do **Mini Baja**, elaborado pela **Engenharia Mecânica**, que fez as carcaças dos Mini Bajas. Os carros ficam nos Laboratórios das Engenharias, no 4º andar do Prédio 11 da Univates. O Raptor Blocos acrescenta a camada de programação, feita por Engenharia de Software e Engenharia da Computação.
+
 ## O problema
 
 Programar um veículo costuma exigir saber C ou Python, instalar ferramentas, entender eletrônica e gravar uma placa. Para um estudante do ensino médio, isso vira uma barreira antes de qualquer diversão. Para uma equipe de Baja, falta um jeito simples de testar ideias de controle sem mexer no código embarcado.

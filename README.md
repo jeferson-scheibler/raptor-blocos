@@ -27,6 +27,10 @@ A primeira apresentação pública está prevista para o **SAE Baja Sul, de 13 a
 
 Um botão de **PARAR** fica sempre visível e funciona mesmo se o programa travar. Veja os requisitos de segurança em [docs/requisitos-ensino-medio.md](docs/requisitos-ensino-medio.md).
 
+## De onde vem
+
+O Raptor Blocos nasce do projeto **Mini Baja**, elaborado pela **Engenharia Mecânica** da Univates, que fez as carcaças dos Mini Bajas. Os carros estão disponíveis nos **Laboratórios das Engenharias, no 4º andar do Prédio 11 da Univates**. O software e a eletrônica são construídos pelos cursos de **Engenharia de Software** e de **Engenharia da Computação**, com organização do DATI.
+
 ## Como o projeto está organizado
 
 ```
