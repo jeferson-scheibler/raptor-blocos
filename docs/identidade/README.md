@@ -22,7 +22,7 @@ Arquivos oficiais do logo e das imagens do projeto. As regras de cor, tipografia
 - Margem livre em volta do logo: pelo menos a altura do olho.
 - Tamanho mínimo: 32 px de largura (o logo ainda lê bem nesse tamanho).
 - Sobre fotos ou fundos coloridos, use um painel branco ou grafite atrás do logo.
-- Os textos das faixas estão convertidos em curvas (fonte Barlow Semi Condensed), então não dependem de fonte instalada.
+- Os textos das faixas estão convertidos em curvas (fonte Ubuntu), então não dependem de fonte instalada.
 
 ## Licença
 

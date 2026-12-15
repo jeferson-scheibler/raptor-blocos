@@ -42,8 +42,8 @@ Cores de categoria dos blocos (todas com contraste suficiente com texto branco o
 
 ## Tipografia
 
-- Fonte: **Barlow Semi Condensed** (a mesma da tela do celular do mini baja), pesos 500, 600 e 700.
-- Títulos em peso 700, texto em 500.
+- Fonte: **Ubuntu** (Bold nos títulos e Medium no texto), no app, nos guias, no logo e nas faixas. Alternativa gratuita se faltar: Noto Sans.
+- A tela de controle do celular, que roda dentro do carro, continua com a fonte Barlow Semi Condensed embutida no firmware.
 - Tamanho mínimo de 16 px.
 
 ## Texto

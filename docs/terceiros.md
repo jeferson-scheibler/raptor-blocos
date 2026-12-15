@@ -5,6 +5,7 @@ Atualize esta lista a cada dependência nova. Cada linha traz o nome, a licença
 | Nome | Licença | Onde |
 |---|---|---|
 | Barlow Semi Condensed (fonte) | SIL Open Font License 1.1 | `firmware/gerador_da_tela/` |
+| Ubuntu (fonte) | Ubuntu Font Licence 1.0 | `docs/identidade/` (textos das faixas, em curvas) e app (planejado) |
 | STM32duino VL53L3CX (biblioteca Arduino) | BSD 3-Clause | `firmware/mini_baja_v0/` |
 | Núcleo Arduino para ESP32 (Espressif) | LGPL 2.1 | `firmware/` |
 | Blockly (Google) | Apache 2.0 | `software/blocos/` (planejado) |
