@@ -1,3 +1,5 @@
+![Raptor Blocos: programe um mini baja arrastando blocos](docs/identidade/raptor-banner.png)
+
 # Raptor Blocos
 
 Programe um mini baja de verdade arrastando blocos.

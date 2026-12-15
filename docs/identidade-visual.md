@@ -55,4 +55,4 @@ Cores de categoria dos blocos (todas com contraste suficiente com texto branco o
 
 ## Logo
 
-O logo do projeto é um raptor estilizado, preto, com uma faixa laranja e uma engrenagem. O arquivo original fica em `docs/identidade/` quando o desenho for enviado. Usar sobre fundo branco ou grafite, com margem livre igual à altura da engrenagem.
+O logo é uma **cabeça de raptor** (ave de rapina) estilizada, em formas angulares: crista em laranja, pescoço e bico em grafite e olho branco. Os arquivos oficiais ficam em [identidade/](identidade/), com versões para fundo claro e escuro, ícone quadrado e faixas. Veja lá as regras de uso.
