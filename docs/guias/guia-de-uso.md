@@ -1,6 +1,6 @@
 # Guia de uso
 
-Estado: **esqueleto**. Será escrito junto com o app (M1 a M3). Cada seção abaixo vira uma tela ou uma página curta, com imagens.
+Estado: **esqueleto**. O guia será escrito junto com o app (M1 a M3), e cada seção abaixo virará uma tela ou uma página curta, com imagens.
 
 1. Instalar o app (Windows, Linux).
 2. Abrir e conhecer a tela: caixa de blocos, área de montagem, botões Play e PARAR, simulador.

@@ -33,4 +33,4 @@ Tudo sobre o corpo do mini baja: esquemas, placa, lista de materiais, gabaritos,
 
 ## Origem dos arquivos
 
-Esta pasta nasceu de uma cópia das pastas de trabalho do mini baja (dezembro de 2026). Os arquivos podem ter avançado nas pastas originais depois da cópia. Quem mexer em uma peça aqui deve avisar nas issues.
+Esta pasta nasceu de uma cópia das pastas de trabalho do mini baja (dezembro de 2026), e os arquivos originais podem ter avançado depois disso. Quem alterar uma peça aqui deve avisar nas *issues*.

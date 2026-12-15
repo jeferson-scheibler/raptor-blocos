@@ -16,4 +16,9 @@ O Raptor Blocos usa duas licenças abertas, cada uma no que combina melhor com o
 
 ## Terceiros
 
-Bibliotecas e fontes têm licenças próprias. A fonte Barlow Semi Condensed, usada na tela do celular, é distribuída sob a SIL Open Font License, e as fontes Ubuntu e Ubuntu Mono, usadas nas faixas, na camiseta e no app, sob a Ubuntu Font Licence 1.0. A lista completa fica em `docs/terceiros.md` e deve ser atualizada a cada dependência nova.
+Bibliotecas e fontes têm licenças próprias:
+
+- Barlow Semi Condensed (tela do celular): SIL Open Font License.
+- Ubuntu e Ubuntu Mono (faixas, camiseta e app): Ubuntu Font Licence 1.0.
+
+A lista completa está em `docs/terceiros.md` e deve ser atualizada a cada nova dependência.

@@ -29,7 +29,7 @@ Roteiro de **90 minutos** para uma turma de até 16 estudantes, em duplas, com 1
 - O que perguntaram mais de uma vez.
 - O que gostaram e o que pediram.
 
-Os registros ficam em uma issue com o rótulo `oficina`, sem nomes de estudantes.
+Os registros ficam em uma *issue* com o rótulo `oficina`, sem nomes de estudantes.
 
 ## Cuidados
 

@@ -1,6 +1,6 @@
 # Registro de decisões
 
-Cada decisão importante vira um arquivo curto aqui, para quem chegar depois saber **o que** foi decidido e **por quê**. Para propor uma decisão nova, copie `0000-modelo.md`, abra uma issue com o rótulo `decisao` e discuta antes de implementar.
+Cada decisão importante vira um arquivo curto aqui, para quem chegar depois saber **o que** foi decidido e **por quê**. Para propor uma decisão nova, copie `0000-modelo.md`, abra uma *issue* com o rótulo `decisao` e discuta antes de implementar.
 
 | Nº | Decisão | Estado |
 |---|---|---|

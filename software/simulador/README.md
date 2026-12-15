@@ -14,4 +14,4 @@ Carro virtual que fala o mesmo protocolo do carro real.
 - Seta e farol visuais, buzzer com som simples.
 - Obedece à regra de parada por falta de sinal igual ao carro.
 
-Se o simulador e o carro se comportarem diferente para o mesmo programa, é defeito: abra uma issue dizendo qual dos dois está errado.
+Se o simulador e o carro se comportarem diferente para o mesmo programa, é defeito: abra uma *issue* dizendo qual dos dois está errado.

@@ -1,6 +1,6 @@
 # Lista de materiais
 
-Reúne o que se sabe do mini baja. **Quantidades, valores e links precisam ser conferidos** (tarefa T-012). Estados: **ok** (funcionando no carro), **sim.** (testado só em simulação), **plano** (ainda não montado ou sem calibração).
+Reúne o que se sabe do mini baja. **Quantidades, valores e links precisam ser conferidos** (tarefa T-012). Os estados são: **ok** (funcionando no carro), **sim.** (testado apenas em simulação) e **plano** (ainda não montado ou sem calibração).
 
 ## Eletrônica
 
@@ -32,7 +32,7 @@ Reúne o que se sabe do mini baja. **Quantidades, valores e links precisam ser c
 
 ## Peças impressas em 3D
 
-Impressora usada: Bambu Lab A1. Material: PLA, com PLA transparente nas lentes. Arquivos em [caixas-3d/](caixas-3d/).
+Impressora Bambu Lab A1, com PLA e, nas lentes, PLA transparente. Arquivos em [caixas-3d/](caixas-3d/).
 
 | Peça | Arquivo | Estado |
 |---|---|---|

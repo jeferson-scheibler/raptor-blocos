@@ -36,7 +36,7 @@ Como as partes do Raptor Blocos se ligam. As decisões formais, com prós e cont
                     +---------------------------+
 ```
 
-O app decide o que fazer e o carro decide o que é seguro fazer. O programa roda no computador e manda ao carro o estado desejado, por exemplo tração em 40% e seta esquerda ligada. O carro só aplica esse estado enquanto recebe sinal e o sensor não acusa obstáculo.
+O app decide o que fazer, e o carro decide o que é seguro fazer. O programa roda no computador e envia ao carro o estado desejado (por exemplo, tração em 40% e seta esquerda ligada), que o carro só aplica enquanto receber sinal e enquanto o sensor não acusar obstáculo.
 
 ## Decisões em resumo
 
@@ -74,7 +74,7 @@ O WebKitGTK do Linux renderiza de forma um pouco diferente. A integração cont�
 ## 2. Como os blocos viram comandos
 
 1. O estudante monta os blocos no Blockly.
-2. O Blockly gera uma árvore de instruções em JSON, no nosso formato (não gera JavaScript solto). Assim dá para validar, salvar, mostrar e rodar o programa no simulador ou no carro sem executar código arbitrário.
+2. O Blockly gera uma árvore de instruções em JSON, no nosso formato (não gera JavaScript solto). Assim é possível validar, salvar, mostrar e rodar o programa no simulador ou no carro sem executar código arbitrário.
 3. O núcleo, um interpretador pequeno com relógio próprio, executa as instruções passo a passo. Cada bloco muda o estado desejado do carro (tração, direção, luzes, buzzer) ou espera algo (tempo, sensor).
 4. A cada 100 ms, o núcleo manda ao carro o estado completo. Isso também serve de sinal de vida.
 5. O carro aplica o estado dentro de limites seguros e responde com o estado real e os sensores.
@@ -162,6 +162,6 @@ A tela do celular continua como controle manual e serve de teste durante o desen
 ## 8. Qualidade e segurança
 
 - **Testes:** núcleo, protocolo e simulador com Vitest. O protocolo tem testes de compatibilidade com exemplos fixos em `software/protocolo/exemplos/`.
-- **Integração contínua:** a cada pull request, roda os testes e compila o app nos três sistemas.
+- **Integração contínua:** a cada *pull request*, roda os testes e compila o app nos três sistemas.
 - **Segurança:** camadas independentes (app, carro, físico). Cada uma para o carro sem depender das outras.
 - **Privacidade:** o app não coleta dados, não usa a internet para funcionar e não tem contas.

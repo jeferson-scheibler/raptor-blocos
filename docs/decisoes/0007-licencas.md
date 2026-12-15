@@ -10,7 +10,7 @@ O projeto será aberto aos colegas e usado em escolas. A licença precisa ser si
 
 ## Decisão
 
-Código sob MIT. Documentação, esquemas, desenhos e modelos 3D sob CC BY-SA 4.0. Detalhes em `LICENCAS.md`.
+O código fica sob a licença MIT. A documentação, os esquemas, os desenhos e os modelos 3D ficam sob a CC BY-SA 4.0. Detalhes em `LICENCAS.md`.
 
 ## Consequências
 

@@ -9,7 +9,7 @@ Em oficinas e no desenvolvimento nem sempre haverá um carro por perto. Queremos
 
 ## Decisão
 
-O simulador é um "transporte" do app, que fala as mesmas mensagens do carro. Há também um carro falso por linha de comando, em Node, para testes de conexão. Física inicial simples (modelo cinemático), com sensor de distância por raio.
+O simulador é um "transporte" do app e fala as mesmas mensagens que o carro. Há também um carro falso, em Node, executado por linha de comando para testes de conexão. A física inicial é simples (modelo cinemático), com sensor de distância por raio.
 
 ## Consequências
 

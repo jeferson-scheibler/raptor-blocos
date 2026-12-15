@@ -23,7 +23,7 @@ body:
     id: pronto
     attributes:
       label: Critérios de pronto
-      description: Como saber que acabou. Uma lista de itens que dá para conferir.
+      description: Como saber que acabou. Uma lista de itens que possam ser conferidos.
       placeholder: "- [ ] ...\n- [ ] ..."
     validations: { required: true }
   - type: dropdown

@@ -20,7 +20,7 @@ app  ->  blocos  ->  nucleo  ->  protocolo
                         +------>  simulador  (implementa o mesmo protocolo)
 ```
 
-Regra de ouro: `nucleo`, `protocolo` e `simulador` **não** conhecem o Tauri nem o Blockly. Assim dá para testá-los sozinhos e trocar a janela se for preciso.
+Regra de ouro: `nucleo`, `protocolo` e `simulador` **não** conhecem o Tauri nem o Blockly. Assim é possível testá-los isoladamente e trocar a janela, se for preciso.
 
 ## Ambiente de desenvolvimento (quando o código existir)
 
@@ -37,4 +37,4 @@ pnpm dev         # abre o app em modo de desenvolvimento
 pnpm build       # gera o instalador
 ```
 
-Se um comando não funcionar quando o código chegar, abra uma issue: o objetivo é qualquer pessoa montar o ambiente em até 30 minutos.
+Se um comando não funcionar quando o código chegar, abra uma *issue*: o objetivo é qualquer pessoa montar o ambiente em até 30 minutos.

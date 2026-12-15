@@ -16,7 +16,7 @@ Os blocos precisam virar ações do carro. O programa pode ser executado pelo ap
 
 ## Decisão
 
-No MVP, o programa roda no computador, e o carro recebe o estado desejado a cada 100 ms. O carro para sozinho sem sinal. O modo autônomo (programa enviado ao carro) fica pós-MVP e reutilizará a árvore de instruções.
+No MVP, o programa roda no computador, e o carro recebe o estado desejado a cada 100 ms, parando sozinho quando fica sem sinal. O modo autônomo (programa enviado ao carro) fica para depois do MVP e reutilizará a árvore de instruções.
 
 ## Consequências
 

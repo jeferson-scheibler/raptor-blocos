@@ -13,7 +13,7 @@ Versão de 15/12/2026, a revisar a cada marco.
 | Prazo | cerca de 47 semanas a partir de 15/12/2026 |
 | Carro | mini baja com ESP32 TTGO T7 V1.3, controlado hoje pelo celular via Wi-Fi |
 
-Como a equipe começa com uma pessoa, o plano separa o essencial (caminho crítico, que dá para fazer sozinho) do que depende de novos colaboradores.
+Como a equipe começa com uma pessoa, o plano separa o essencial (caminho crítico, que pode ser feito por uma só pessoa) do que depende de novos colaboradores.
 
 ## Estado do carro
 
@@ -74,7 +74,7 @@ Pendências que afetam o app:
 
 ## Marcos
 
-Cada marco tem uma data-alvo e um resultado que dá para demonstrar. As datas supõem trabalho em tempo parcial, junto com as aulas. Se o prazo apertar, corta-se escopo e nunca segurança.
+Cada marco tem uma data-alvo e um resultado demonstrável. As datas supõem trabalho em tempo parcial, junto com as aulas. Se o prazo apertar, reduz-se o escopo, nunca a segurança.
 
 | Marco | Período | Resultado |
 |---|---|---|
@@ -99,7 +99,7 @@ Um atraso em qualquer etapa empurra as seguintes. O que está fora dessa linha (
 
 Numa equipe pequena, uma pessoa pode ter vários papéis, mas cada papel precisa de alguém responsável.
 
-**Coordenação (por enquanto, Jeferson).** Mantém o roteiro e as prioridades, revisa as decisões e os pull requests de firmware e protocolo, e faz a ponte com o DATI, a organização do evento e as escolas.
+**Coordenação (por enquanto, Jeferson).** Mantém o roteiro e as prioridades, revisa as decisões e os *pull requests* de firmware e protocolo, e faz a ponte com o DATI, a organização do evento e as escolas.
 
 **Engenharia de Software**
 
@@ -146,7 +146,7 @@ Numa equipe pequena, uma pessoa pode ter vários papéis, mas cada papel precisa
 
 **Qualquer tarefa**
 
-- Faz o que a issue pede, com os critérios marcados.
+- Faz o que a *issue* pede, com os critérios marcados.
 - Tem teste, ou uma explicação de por que não tem.
 - Foi revisada por outra pessoa e entrou na `main`.
 - Documentação e `CHANGELOG.md` atualizados.
@@ -162,7 +162,7 @@ Numa equipe pequena, uma pessoa pode ter vários papéis, mas cada papel precisa
 | M3 | Todos os blocos do MVP funcionam no carro e no simulador com o mesmo resultado, e o instalador é gerado |
 | M4 | Oficina piloto feita, 8 em cada 10 estudantes concluem a atividade básica, relatório publicado |
 | M5 | Instaladores de Windows e Linux publicados e guia de oficina revisado após o piloto |
-| M6 | 2 horas de uso contínuo sem travar, carro reserva montado, nenhuma issue crítica aberta |
+| M6 | 2 horas de uso contínuo sem travar, carro reserva montado, nenhuma *issue* crítica aberta |
 | M7 | Ensaio geral sem falhas, kit de demonstração empacotado, apresentação preparada |
 
 **MVP**
@@ -176,8 +176,8 @@ Numa equipe pequena, uma pessoa pode ter vários papéis, mas cada papel precisa
 ## Ritmo de trabalho
 
 - Uma reunião aberta por mês (DATI), com pauta e ata curta.
-- Uma issue por tarefa, com marco e critérios.
-- Revisão de pull request em até 7 dias.
+- Uma *issue* por tarefa, com marco e critérios.
+- Revisão de *pull request* em até 7 dias.
 - Demonstração curta no fim de cada marco.
 - Um registro de decisão para cada escolha grande.
 
@@ -185,4 +185,4 @@ Numa equipe pequena, uma pessoa pode ter vários papéis, mas cada papel precisa
 
 - Se haverá espaço e tomada para uma pista de demonstração.
 - As regras do Wi-Fi no local.
-- Se dá para apresentar na programação oficial ou só no estande.
+- Se é possível apresentar na programação oficial ou somente no estande.

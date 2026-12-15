@@ -24,7 +24,7 @@ Se um script pedir outra biblioteca, instale e acrescente aqui.
 
 ## Impressão
 
-Impressora de referência: Bambu Lab A1, PLA. Cada script comenta a orientação ideal e se precisa de suporte. Para peças de encaixe, imprima o gabarito antes.
+Impressora de referência: Bambu Lab A1, com PLA. Cada script indica a melhor orientação de impressão e se a peça precisa de suporte. Nas peças de encaixe, imprima antes o gabarito.
 
 ## Estado das peças
 

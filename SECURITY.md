@@ -19,4 +19,4 @@ O mini baja tem bateria de 12 V, motores e peças em movimento. Em qualquer ofic
 
 ## Como relatar uma falha
 
-Se você achou um problema de segurança (por exemplo, um jeito de controlar o carro sem senha), **não abra uma issue pública**. Escreva para a equipe pelo canal combinado com o DATI, descrevendo o que viu e como repetir. Vamos responder em até 7 dias.
+Se você encontrou um problema de segurança (por exemplo, um modo de controlar o carro sem senha), **não abra uma issue pública**. Escreva para a equipe pelo canal combinado com o DATI, descrevendo o que observou e como reproduzir o problema. A resposta virá em até 7 dias.

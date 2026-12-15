@@ -19,7 +19,7 @@ O carro hoje cria a própria rede Wi-Fi e serve uma página pelo celular. Querem
 
 ## Decisão
 
-WebSocket no Wi-Fi do carro como principal. USB serial como plano B e para atualizar o firmware (pós-MVP, mas o protocolo já é pensado para funcionar sobre qualquer canal). Bluetooth fica fora.
+Adota-se o WebSocket no Wi-Fi do carro como ligação principal, e a USB serial como plano B e para atualizar o firmware (depois do MVP, embora o protocolo já seja pensado para funcionar sobre qualquer canal). O Bluetooth fica de fora.
 
 ## Consequências
 

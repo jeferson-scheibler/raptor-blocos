@@ -102,7 +102,7 @@ Responde com `pong`. Serve para medir a latência.
 {"t":"ola","v":1,"fw":"0.1.0","id":"A1B2","tem":["tracao","direcao","setas","farol","buzzer","distancia","bateria"],"limites":{"tracao_oficina":40,"tracao_livre":100,"bloqueio_mm":400,"alerta_mm":1200,"sem_sinal_ms":500}}
 ```
 
-O campo `tem` lista o que o carro tem. O app **esconde ou desativa** os blocos que o carro não suporta. Se a versão `v` do carro for diferente da do app, o carro responde com `erro` `VERSAO` e os dois mostram uma mensagem clara.
+O campo `tem` informa o que o carro possui, e o app **esconde ou desativa** os blocos que ele não suporta. Se a versão `v` do carro for diferente da do app, o carro responde com `erro` `VERSAO` e os dois mostram uma mensagem clara.
 
 ### `estado`
 

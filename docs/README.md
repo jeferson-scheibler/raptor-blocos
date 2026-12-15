@@ -9,6 +9,6 @@
 | [identidade-visual.md](identidade-visual.md) | Cores, tipos de letra e regras de desenho |
 | [decisoes/](decisoes/) | Registro de decisões importantes, com os motivos |
 | [guias/](guias/) | Guias de uso, de montagem e de oficina |
-| [roteiro/](roteiro/) | Tarefas organizadas por marco, prontas para virar issues |
+| [roteiro/](roteiro/) | Tarefas organizadas por marco, prontas para virar *issues* |
 | [glossario.md](glossario.md) | Palavras técnicas explicadas |
 | [terceiros.md](terceiros.md) | Bibliotecas e fontes de terceiros |

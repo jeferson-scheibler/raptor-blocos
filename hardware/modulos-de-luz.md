@@ -14,13 +14,13 @@ Nada aqui foi montado nem testado com os anéis. Os itens marcados *a confirmar*
 
 Todos usam LED 5050 (5 x 5 mm), 5 V e 0,3 W por LED (cerca de 60 mA no máximo). O anel de 12 é maior que o de 16, porque os LEDs dele ficam mais afastados.
 
-A barra de 8 foi registrada antes como 57,2 x 10,5 x 2,6 mm (medida das peças do carro), e a loja informa 55 x 10,5 x 3,2 mm. Pode ser outro modelo. Meça a peça com paquímetro antes de desenhar os suportes e anote o valor aqui.
+A barra de 8 foi registrada antes como 57,2 x 10,5 x 2,6 mm (medida das peças do carro), e a loja informa 55 x 10,5 x 3,2 mm. Pode ser outro modelo; por isso, meça a peça com paquímetro antes de desenhar os suportes e anote o valor aqui.
 
 Nas fotos da loja, os anéis têm furos de fixação e pontos de solda para a entrada (DIN, 5 V, GND) e a saída (DOUT) de dados.
 
 ## O que os datasheets dizem
 
-O datasheet do WS2812B (World Semi) vale para estes módulos. A loja também linka o do WS2812 antigo, que não vale (veja o aviso abaixo). Os PDFs não estão no repositório, por serem do fabricante. Eles podem ser baixados em world-semi.com.
+O *datasheet* do WS2812B (World Semi) vale para estes módulos. A loja também indica o link do *datasheet* do WS2812 antigo, que não vale (veja o aviso abaixo). Os PDFs do fabricante não estão no repositório e podem ser baixados em world-semi.com.
 
 | Item | WS2812B | Consequência no projeto |
 |---|---|---|
@@ -34,7 +34,7 @@ O datasheet do WS2812B (World Semi) vale para estes módulos. A loja também lin
 | Proteção | Protege contra 5 V invertido | Conferir a polaridade mesmo assim |
 | Temperatura (loja) | -20 a 50 graus C | Evitar sol direto e caixa fechada |
 
-O datasheet que a loja linka (`WS2812-Datasheet.pdf`) é do WS2812 antigo, de 6 pinos, com alimentação de 6 a 7 V e outros tempos (por exemplo, bit 1 com 0,7 us alto e 0,6 us baixo). Os módulos desta lista são WS2812B, de 4 pinos e 5 V.
+O *datasheet* que a loja linka (`WS2812-Datasheet.pdf`) é do WS2812 antigo, de 6 pinos, com alimentação de 6 a 7 V e outros tempos (por exemplo, bit 1 com 0,7 us alto e 0,6 us baixo). Os módulos desta lista são WS2812B, de 4 pinos e 5 V.
 
 ## Uso proposto (a confirmar)
 

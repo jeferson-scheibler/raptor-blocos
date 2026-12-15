@@ -19,7 +19,7 @@ Visual de equipamento de engenharia, sóbrio e legível, em amarelo, grafite e b
 
 Texto sobre amarelo é sempre grafite. Amarelo sobre branco só serve para formas, nunca para texto.
 
-Cores de categoria dos blocos. O texto é grafite sobre amarelo e âmbar, e branco nas demais. Todas levam ícone, para que a cor nunca seja a única pista.
+Cores de categoria dos blocos (texto grafite sobre amarelo e âmbar, e branco nas demais). Todas levam ícone, para que a cor nunca seja a única pista:
 
 | Categoria | Cor |
 |---|---|
@@ -31,7 +31,7 @@ Cores de categoria dos blocos. O texto é grafite sobre amarelo e âmbar, e bran
 | Controle | `#5A5E66` |
 | Contas | `#3F8F5B` |
 
-Parar é a única cor de alerta: um vermelho (`#D62828`) usado só no botão PARAR e nas falhas. Essa exceção existe por segurança, porque vermelho para "parar" é universal. Confirmado pela coordenação em 15/12/2026.
+O vermelho (`#D62828`) é a única cor de alerta e aparece somente no botão PARAR e nas falhas. Essa exceção à paleta existe por segurança, pois o vermelho para "parar" é universal. Foi confirmada pela coordenação em 15/12/2026.
 
 ## Regras de desenho
 

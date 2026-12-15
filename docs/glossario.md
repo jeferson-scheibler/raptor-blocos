@@ -24,7 +24,7 @@
 | INA219 | Sensor que mede tensão e corrente da bateria |
 | Pino de boot | Pino da ESP32 que muda como ela liga se tiver sinal no momento errado |
 | MVP | A menor versão que já é útil e pode ser mostrada |
-| Marco | Uma data com um resultado que dá para demonstrar |
+| Marco | Uma data com um resultado que pode ser demonstrado |
 | Issue | Uma tarefa ou um relato no GitHub |
 | Pull request (PR) | Um pedido para incluir uma mudança no projeto |
 | DATI | Diretório Acadêmico de Tecnologia da Informação |

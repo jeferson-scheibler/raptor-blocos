@@ -28,7 +28,7 @@
 | Código | Tarefa | Área | Tam. | Perfil |
 |---|---|---|---|---|
 | T-100 | Teste de longa duração: 2 horas de uso contínuo | app | M | ES, EC |
-| T-101 | Corrigir issues críticas e altas | app | G | Todos |
+| T-101 | Corrigir *issues* críticas e altas | app | G | Todos |
 | T-102 | Montar o carro reserva | hardware | G | EC |
 | T-103 | Kit de demonstração: roteador, cabos, pista, caixas, etiquetas, peças de reposição | oficina | M | Todos |
 | T-104 | Plano B de conexão (USB) testado no local de ensaio | firmware | M | EC |

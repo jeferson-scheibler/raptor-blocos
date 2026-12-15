@@ -2,7 +2,7 @@
 
 # Raptor Blocos
 
-Programa de computador, aberto e gratuito, para controlar um mini baja montando blocos, no estilo do LEGO Mindstorms EV3. Você monta o programa, aperta Play e o carro anda, pisca e buzina. Sem o carro por perto, um simulador na tela faz o mesmo.
+Programa de computador, aberto e gratuito, para controlar um mini baja montando blocos, no estilo do LEGO Mindstorms EV3. Você monta o programa, aperta Play e o carro anda, pisca e buzina. Sem o carro por perto, um simulador na tela cumpre o mesmo papel.
 
 > Status: planejamento. O app ainda não existe. O plano e a estrutura estão em [docs/plano-de-trabalho.md](docs/plano-de-trabalho.md).
 
@@ -29,7 +29,7 @@ O botão PARAR fica sempre visível e funciona mesmo se o programa travar. Os re
 
 ## Origem e organização
 
-O projeto parte do Mini Baja da Engenharia Mecânica da Univates, que fez as carcaças dos carros. Eles ficam nos Laboratórios das Engenharias, no 4º andar do Prédio 11. O software e a eletrônica ficam com os cursos de Engenharia de Software e de Engenharia da Computação.
+O projeto parte do Mini Baja da Engenharia Mecânica da Univates, que construiu as carcaças dos carros, hoje nos Laboratórios das Engenharias, no 4º andar do Prédio 11. O software e a eletrônica ficam a cargo dos cursos de Engenharia de Software e de Engenharia da Computação.
 
 Quem organiza o projeto e puxa o grupo é o DATI (Diretório Acadêmico de Tecnologia da Informação). Ele reúne as pessoas dos cursos, divulga as tarefas, agenda reuniões e oficinas e representa o projeto perante a universidade, as escolas e a organização do evento.
 
@@ -58,11 +58,19 @@ Cada pasta tem um `README.md` com o que há nela.
 
 ## Como participar
 
-O projeto é aberto a todos os colegas. Para sugerir algo, abra uma issue. Para ajudar, pegue uma tarefa do roteiro: há tarefas de código, eletrônica, texto, teste e desenho, e não é preciso saber tudo. Antes da primeira contribuição, leia o [CONTRIBUTING.md](CONTRIBUTING.md) e o [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+O projeto é aberto a todos os colegas. Há duas formas de participar:
+
+- sugerir uma melhoria, abrindo uma *issue*;
+- assumir uma tarefa do [roteiro](docs/roteiro/README.md) (há tarefas de código, eletrônica, texto, teste e desenho, e não é necessário saber tudo).
+
+Antes da primeira contribuição, leia o [CONTRIBUTING.md](CONTRIBUTING.md) e o [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## Licenças
 
-Código (`software/`, `firmware/`): MIT. Documentação e hardware (`docs/`, `hardware/`): CC BY-SA 4.0. Detalhes em [LICENCAS.md](LICENCAS.md).
+- Código (`software/` e `firmware/`): MIT.
+- Documentação e hardware (`docs/` e `hardware/`): CC BY-SA 4.0.
+
+Detalhes em [LICENCAS.md](LICENCAS.md).
 
 ## Segurança
 

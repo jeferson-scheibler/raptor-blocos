@@ -27,7 +27,7 @@ Nas oficinas com estudantes do ensino médio, sempre haverá pelo menos duas pes
 
 ## Onde valem estas regras
 
-Nos repositórios, nas issues, nos pull requests, nos grupos de conversa do projeto, nas reuniões e nas oficinas.
+Nos repositórios, nas *issues*, nos *pull requests*, nos grupos de conversa do projeto, nas reuniões e nas oficinas.
 
 ## Como relatar um problema
 
@@ -35,4 +35,11 @@ Escreva para a coordenação do projeto, pelo canal combinado com o DATI, ou dir
 
 ## O que acontece depois
 
-A coordenação conversa com as pessoas envolvidas. Dependendo do caso, pode haver um pedido de desculpas, um aviso, a remoção de uma contribuição ou o afastamento temporário ou definitivo do projeto. Casos graves são levados também à coordenação do curso e ao diretório acadêmico.
+A coordenação conversa com as pessoas envolvidas. Conforme o caso, a medida pode ser:
+
+- um pedido de desculpas;
+- um aviso;
+- a remoção de uma contribuição;
+- o afastamento temporário ou definitivo do projeto.
+
+Os casos graves são levados também à coordenação do curso e ao diretório acadêmico.
