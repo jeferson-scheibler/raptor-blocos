@@ -6,13 +6,35 @@ Estado: **definição inicial**. Nada aqui foi montado nem testado com os anéis
 
 ## Módulos escolhidos
 
-| Módulo | LEDs | Formato | Dimensões | Estado |
+| Módulo | LEDs | Formato | Dimensões (dados da loja) | Estado |
 |---|---|---|---|---|
-| WS2812 anel de 16 | 16 | Anel | *a medir* (modelos comuns têm cerca de 44 mm de diâmetro externo) | Escolhido, não montado |
-| WS2812 anel de 12 | 12 | Anel | *a medir* (modelos comuns têm cerca de 37 mm de diâmetro externo) | Escolhido, não montado |
-| WS2812 barra de 8 | 8 | Barra | 57,2 x 10,5 x 2,6 mm (CJMCU, medida do carro atual) | Já usado nos piscas, funcionando em simulação |
+| WS2812B anel de 16 | 16 | Anel | Externo 44 mm, interno 32,6 mm | Escolhido, não montado |
+| WS2812B anel de 12 | 12 | Anel | Externo 50 mm, interno 35 mm | Escolhido, não montado |
+| WS2812B barra de 8 | 8 | Barra | 55 x 10,5 x 3,2 mm | Já usado nos piscas, funcionando em simulação |
+
+Todos usam LED 5050 (5 x 5 mm), 5 V e 0,3 W por LED (cerca de 60 mA no máximo). Atenção: o anel de 12 é **maior** que o de 16, porque os LEDs dele ficam mais espaçados.
+
+**Conferir:** a barra de 8 foi registrada antes como 57,2 x 10,5 x 2,6 mm (medida das peças do carro), e a loja informa 55 x 10,5 x 3,2 mm. Pode ser outro modelo. Meça a peça em mãos com paquímetro antes de desenhar ou imprimir os suportes, e anote aqui o valor medido.
 
 Nas fotos de loja, os anéis têm furos de fixação e pontos de solda para entrada (DIN, 5 V, GND) e saída (DOUT) de dados.
+
+## O que os datasheets dizem
+
+Fontes: datasheet do **WS2812B** (World Semi), que vale para estes módulos, e o datasheet do **WS2812** antigo, que a loja linka mas **não** se aplica a eles (veja o aviso abaixo). Os PDFs não foram copiados para o repositório, por serem do fabricante: baixe em world-semi.com.
+
+| Item | WS2812B (vale) | Consequência no projeto |
+|---|---|---|
+| Alimentação | 4,5 a 5,5 V de operação, máximo absoluto de 5,3 V no VDD | Acertar o LM2596 em **5,0 V** com multímetro. Acima de 5,3 V pode queimar os LEDs |
+| Nível alto de dados | 0,7 x VDD, ou seja, **3,5 V** com 5 V de alimentação | Os 3,3 V da ESP32 ficam abaixo do mínimo. Funciona em fio curto, mas o certo é um **conversor de nível** (74AHCT125) |
+| Velocidade | 800 kbit/s, 1,25 us por bit (mais ou menos 150 ns) | O driver RMT do firmware precisa respeitar esses tempos |
+| Tempos | 0: alto 0,35 us, baixo 0,9 us. 1: alto 0,9 us, baixo 0,35 us | Conferir os valores usados no firmware |
+| Reinício | Linha em nível baixo por mais de 50 us | Esperar 50 us entre quadros |
+| Dados | 24 bits por LED, ordem **verde, vermelho, azul** (GRB), bit mais alto primeiro | Atenção ao ordenar as cores no código |
+| Ligação em série | DOUT de um módulo no DIN do próximo, o sinal é refeito em cada LED | Pode encadear os anéis sem peças extras |
+| Proteção | Tem proteção contra ligar o 5 V invertido | Mesmo assim, confira a polaridade |
+| Temperatura de trabalho (loja) | -20 a 50 graus C | Cuidado com o sol direto e a caixa fechada |
+
+**Aviso:** o datasheet que a loja linka (`WS2812-Datasheet.pdf`) é do WS2812 antigo, de 6 pinos, com alimentação de 6 a 7 V e tempos diferentes (por exemplo, 1: alto 0,7 us, baixo 0,6 us). Os módulos desta lista são **WS2812B**, de 4 pinos e 5 V. Use sempre o datasheet do WS2812B.
 
 ## Uso proposto (a confirmar)
 
@@ -51,7 +73,7 @@ O ramal de 5 V do LM2596 hoje tem porta-fusível de 2 A e alimenta a ESP, o sens
 
 ## Ligação elétrica (recomendações)
 
-- **Linha de dados:** 3,3 V da ESP32 é o mínimo para o WS2812B alimentado em 5 V. Funciona em fio curto, mas no carro, com cabos mais longos e vários módulos, o certo é um **conversor de nível** (74AHCT125 ou 74HCT245) no sinal.
+- **Linha de dados:** o datasheet pede no mínimo 3,5 V no DIN com alimentação de 5 V, e a ESP32 entrega 3,3 V. Funciona em fio curto, mas no carro, com cabos mais longos e vários módulos, use um **conversor de nível** (74AHCT125 ou 74HCT245) no sinal.
 - **Resistor de 330 ohm** em série no primeiro DIN de cada linha.
 - **Capacitor de 1000 uF** perto da entrada de 5 V das luzes, e de 100 nF junto a cada módulo.
 - **GND primeiro:** ligue o GND antes do sinal e do 5 V, e desligue o carro antes de soldar.
@@ -61,7 +83,7 @@ O ramal de 5 V do LM2596 hoje tem porta-fusível de 2 A e alimenta a ESP, o sens
 
 ## Para a próxima etapa
 
-1. Medir os anéis reais (diâmetro externo, interno, espessura, furos) e anotar aqui.
+1. Medir os módulos reais (espessura, furos e posição da entrada de dados) e conferir as dimensões da loja.
 2. Decidir o papel de cada módulo (tabela de uso proposto).
 3. Desenhar as peças 3D: suporte e lente do anel (PLA transparente ou difusor), seguindo o estilo de `hardware/caixas-3d/gera_fita.py`.
 4. Estender o firmware: segundo canal de LEDs e efeitos de farol (aceso, posição, alerta).
