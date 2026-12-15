@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+build/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.local
+# Senhas e chaves nunca entram no repositório
+segredos.h

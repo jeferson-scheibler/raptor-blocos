@@ -1,0 +1,42 @@
+name: Algo não funciona
+description: Relate um erro no app, no simulador, no firmware ou na montagem.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde aconteceu
+      options: [App, Simulador, Protocolo, Firmware, Hardware, Documentação]
+    validations: { required: true }
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: Conte com suas palavras. Se puder, anexe uma imagem.
+    validations: { required: true }
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava que acontecesse
+    validations: { required: true }
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir o problema
+      placeholder: "1. Abri o app\n2. Montei este programa\n3. Apertei Play"
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app e sistema (Windows, Linux, macOS)
+  - type: dropdown
+    id: carro
+    attributes:
+      label: Estava com o carro real ou no simulador?
+      options: [Carro real, Simulador, Os dois]
+  - type: checkboxes
+    id: seguranca
+    attributes:
+      label: Segurança
+      options:
+        - label: Isto NÃO é uma falha de segurança (para essas, veja o SECURITY.md).
+          required: true

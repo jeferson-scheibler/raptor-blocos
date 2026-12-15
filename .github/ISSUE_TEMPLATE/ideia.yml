@@ -1,0 +1,26 @@
+name: Ideia ou sugestão
+description: Sugira um bloco novo, uma melhoria de tela ou uma atividade de oficina.
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia
+    validations: { required: true }
+  - type: textarea
+    id: problema
+    attributes:
+      label: Que problema ou desejo isso resolve
+      description: Quem se beneficia? Estudante do ensino médio, equipe de Baja, quem dá oficina?
+    validations: { required: true }
+  - type: textarea
+    id: exemplo
+    attributes:
+      label: Exemplo de uso
+      placeholder: "Quero um bloco que faça o carro dar uma volta em 8"
+  - type: checkboxes
+    id: ajuda
+    attributes:
+      label: Posso ajudar
+      options:
+        - label: Quero ajudar a construir isto.

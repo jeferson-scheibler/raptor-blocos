@@ -1,0 +1,38 @@
+name: Tarefa do roteiro
+description: Para a equipe: uma tarefa com resultado claro.
+labels: ["tarefa"]
+body:
+  - type: input
+    id: marco
+    attributes:
+      label: Marco
+      placeholder: "M1 Protótipo ponta a ponta"
+    validations: { required: true }
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options: [app, blocos, nucleo, simulador, protocolo, firmware, hardware, docs, oficina]
+    validations: { required: true }
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que fazer
+    validations: { required: true }
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Critérios de pronto
+      description: Como saber que acabou. Uma lista de itens que dá para conferir.
+      placeholder: "- [ ] ...\n- [ ] ..."
+    validations: { required: true }
+  - type: dropdown
+    id: tamanho
+    attributes:
+      label: Tamanho
+      options: ["P (até 2 horas)", "M (um dia)", "G (uma semana)"]
+  - type: dropdown
+    id: curso
+    attributes:
+      label: Perfil sugerido
+      options: [Engenharia de Software, Engenharia da Computação, Qualquer curso]
