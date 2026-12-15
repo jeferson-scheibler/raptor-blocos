@@ -29,7 +29,7 @@ Cores de categoria dos blocos (todas com contraste suficiente com texto branco o
 | Controle | `#5A5E66` |
 | Contas | `#3F8F5B` |
 
-**Parar** é a única cor de alerta: um vermelho (`#D62828`) usado só no botão PARAR e nas falhas. Essa exceção à paleta existe por segurança, porque vermelho para "parar" é universal. *Ponto a confirmar com a coordenação.*
+**Parar** é a única cor de alerta: um vermelho (`#D62828`) usado só no botão PARAR e nas falhas. Essa exceção à paleta existe por segurança, porque vermelho para "parar" é universal. Confirmado pela coordenação em 15/12/2026.
 
 ## Regras de desenho
 

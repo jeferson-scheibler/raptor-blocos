@@ -2,7 +2,7 @@
 
 | Código | Tarefa | Área | Tam. | Perfil | 1ª |
 |---|---|---|---|---|---|
-| T-001 | Escolher o nome definitivo do projeto e pesquisar se já existe | docs | P | Todos | |
+| T-001 | Nome Raptor Blocos aprovado em 15/12/2026. Falta pesquisar se já existe outro projeto com o mesmo nome | docs | P | Todos | |
 | T-002 | Publicar o repositório no GitHub (conta ou organização do DATI) e ligar as issues, discussões e rótulos | docs | P | Todos | |
 | T-003 | Revisar `docs/` com 3 pessoas de fora (o texto está claro?) | docs | M | Todos | sim |
 | T-004 | Criar o logo do projeto e as regras de uso (`docs/identidade/`) | docs | M | Todos | sim |
