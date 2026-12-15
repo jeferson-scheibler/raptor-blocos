@@ -27,7 +27,7 @@ Fontes: datasheet do **WS2812B** (World Semi), que vale para estes módulos, e o
 | Alimentação | 4,5 a 5,5 V de operação, máximo absoluto de 5,3 V no VDD | Acertar o LM2596 em **5,0 V** com multímetro. Acima de 5,3 V pode queimar os LEDs |
 | Nível alto de dados | 0,7 x VDD, ou seja, **3,5 V** com 5 V de alimentação | Os 3,3 V da ESP32 ficam abaixo do mínimo. Funciona em fio curto, mas o certo é um **conversor de nível** (74AHCT125) |
 | Velocidade | 800 kbit/s, 1,25 us por bit (mais ou menos 150 ns) | O driver RMT do firmware precisa respeitar esses tempos |
-| Tempos | 0: alto 0,35 us, baixo 0,9 us. 1: alto 0,9 us, baixo 0,35 us | Conferir os valores usados no firmware |
+| Tempos | 0: alto 0,35 us, baixo 0,9 us. 1: alto 0,9 us, baixo 0,35 us | Conferido: o firmware atual usa 0,4 us alto e 0,8 us baixo para o bit 0, e 0,8 us alto e 0,4 us baixo para o bit 1 (1,2 us por bit), dentro da tolerância de mais ou menos 150 ns |
 | Reinício | Linha em nível baixo por mais de 50 us | Esperar 50 us entre quadros |
 | Dados | 24 bits por LED, ordem **verde, vermelho, azul** (GRB), bit mais alto primeiro | Atenção ao ordenar as cores no código |
 | Ligação em série | DOUT de um módulo no DIN do próximo, o sinal é refeito em cada LED | Pode encadear os anéis sem peças extras |
