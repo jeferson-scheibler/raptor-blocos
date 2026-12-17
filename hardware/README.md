@@ -8,7 +8,7 @@ Tudo sobre o corpo do mini baja: esquemas, placa, lista de materiais, gabaritos,
 | [pinagem.md](pinagem.md) | Qual fio vai em qual pino da ESP32 |
 | [lista-de-materiais.md](lista-de-materiais.md) | Tudo o que compõe o carro, com estado de cada item |
 | [modulos-de-luz.md](modulos-de-luz.md) | Definição dos módulos WS2812 (anéis de 16 e 12, barra de 8) para sinaleiras e farol |
-| [conectores.md](conectores.md) | Conectores de 3 vias para modularizar os módulos, com convenção de cores e pinos |
+| [conectores.md](conectores.md) | Conectores dos módulos, com convenção de cores e pinos |
 | [esquemas/](esquemas/) | Esquemas de montagem (alimentação e sinais) e de placa, em PNG e SVG, mais os scripts que os geram |
 | [placa/](placa/) | Placa de circuito (projeto em tscircuit e exportação KiCad), em andamento |
 | [gabaritos/](gabaritos/) | Gabaritos impressos em escala 1 para 1 (furos da placa ESP32 T7) |
