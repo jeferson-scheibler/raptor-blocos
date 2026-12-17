@@ -15,6 +15,7 @@ Reúne o que se sabe do mini baja. **Quantidades, valores e links precisam ser c
 | Regulador LM2596 (HW-411) | 1 | 12 V para 5 V | ok |
 | Barras WS2812 (CJMCU, 8 LEDs) | 2 | Pisca traseiro. Resistor de 330 ohm no sinal, capacitor de 1000 uF no 5 V | sim. |
 | Kit de cabos com conector de 3 vias (vermelho, preto, branco) | a definir | Modularizar os módulos de luz. Ver [conectores.md](conectores.md). Tipo exato a confirmar (JST XH ou PH) | plano |
+| Painel de 4 matrizes 8x8 com MAX7219 | 1 | Ré, freio e mensagens na traseira (proposto). Ver [modulos-plug-and-play.md](modulos-plug-and-play.md) | plano |
 | Anel WS2812 de 16 LEDs | 1 | Farol principal (proposto). Ver [modulos-de-luz.md](modulos-de-luz.md) | plano |
 | Anel WS2812 de 12 LEDs | 1 | Farol auxiliar ou posição (proposto) | plano |
 | Driver WD-2404 | 1 | Direção, opção passo | plano |

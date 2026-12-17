@@ -18,6 +18,8 @@ A barra de 8 foi registrada antes como 57,2 x 10,5 x 2,6 mm (medida das peças d
 
 Nas fotos da loja, os anéis têm furos de fixação e pontos de solda para a entrada (DIN, 5 V, GND) e a saída (DOUT) de dados.
 
+Na traseira há ainda um painel de matrizes 32 x 8 com MAX7219, que não é WS2812 e tem porta própria (ver [modulos-plug-and-play.md](modulos-plug-and-play.md)). A divisão atual das luzes também está naquele documento.
+
 ## O que os datasheets dizem
 
 O *datasheet* do WS2812B (World Semi) vale para estes módulos. A loja também indica o link do *datasheet* do WS2812 antigo, que não vale (veja o aviso abaixo). Os PDFs do fabricante não estão no repositório e podem ser baixados em world-semi.com.
