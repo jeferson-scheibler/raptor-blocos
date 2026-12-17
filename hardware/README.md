@@ -4,6 +4,7 @@ Tudo sobre o corpo do mini baja: esquemas, placa, lista de materiais, gabaritos,
 
 | Pasta ou arquivo | O que tem |
 |---|---|
+| [modulos-plug-and-play.md](modulos-plug-and-play.md) | Portas, conector de 4 vias, identificação e proteções das luzes |
 | [pinagem.md](pinagem.md) | Qual fio vai em qual pino da ESP32 |
 | [lista-de-materiais.md](lista-de-materiais.md) | Tudo o que compõe o carro, com estado de cada item |
 | [modulos-de-luz.md](modulos-de-luz.md) | Definição dos módulos WS2812 (anéis de 16 e 12, barra de 8) para sinaleiras e farol |

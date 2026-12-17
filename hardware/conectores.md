@@ -4,6 +4,8 @@ Cada módulo (barra, anel, sensor, servo) liga na placa por um conector pequeno,
 
 Escolha inicial, ainda sem as peças em mãos. Os itens *a confirmar* dependem de medir.
 
+Os módulos de luz passam a usar **4 vias**, com identificação automática: ver [modulos-plug-and-play.md](modulos-plug-and-play.md). O kit de 3 vias descrito abaixo serve para testes e para módulos sem identificação.
+
 ## Conector escolhido
 
 Kit de cabos de 3 vias com conector de plástico branco, fios vermelho, preto e branco, peça fêmea (no cabo) e macho (para a placa), com os terminais já crimpados. Pelas fotos, é da família JST, de 3 pinos e com chave de encaixe.
@@ -35,7 +37,7 @@ Isso atende os módulos de luz (até cerca de 1 A num anel de 16, no pior caso),
 | 2 | Vermelho | +5 V |
 | 3 | Branco | Dados |
 
-Preto é sempre GND, vermelho é sempre +5 V e branco é sempre sinal. Vale para as barras e anéis WS2812B e para qualquer módulo novo de 3 fios.
+Preto é sempre GND, vermelho é sempre +5 V e branco é sempre sinal. Vale para qualquer módulo de 3 fios. Os módulos de luz acrescentam um quarto pino, o ID.
 
 Cuidados:
 
